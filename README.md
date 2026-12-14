@@ -1,16 +1,4 @@
-To be added
-
-project manager-anthony
-
-presentation manager-Francisco
-
-requirements manager-chris
-
-Design manager-ish
-
-Testing manager-theonlyachoudhary
-
-#Setting up the Project for Team 5
+#Setting up the Project
 #Needed Tools 
 - Python 3.8 and onward 
     - Install Python from [python.org](https://www.python.org/downloads/)
